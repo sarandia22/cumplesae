@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Para {{ c.para }} 💛</title>
+<title>Para Sad 💛</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link rel="stylesheet" href="static/style.css">
 </head>
 <body>
 <canvas id="confetti" aria-hidden="true"></canvas>
@@ -16,18 +16,18 @@
   <div class="sobre" id="sobre">
     <div class="carta" id="carta">
       <div class="papel">
-        <h1 class="titulo">{{ c.titulo }}<span>{{ c.para }}</span></h1>
+        <h1 class="titulo">¡¡¡Feliz cumpleaños :D!!!<span>Sad</span></h1>
         <figure class="foto">
-          <img src="{{ url_for('static', filename='ilustracion.jpg') }}" alt="Ilustración de un niño rubio con una rosa roja" loading="lazy">
+          <img src="static/ilustracion.jpg" alt="Ilustración de un niño rubio con una rosa roja" loading="lazy">
         </figure>
-        <p class="pregunta">{{ c.pregunta }}</p>
-        <blockquote>“{{ c.cita }}”</blockquote>
+        <p class="pregunta">¿sabes que te aprecio mucho?</p>
+        <blockquote>“Si vienes, por ejemplo, a las cuatro de la tarde, desde las tres yo empezaría a ser dichoso. Cuanto más avance la hora, más feliz me sentiré. A las cuatro en punto, estaré agitado e inquieto; ¡descubriré el precio de la felicidad!Pero si vienes a cualquier hora, ”</blockquote>
         <div class="cinta"></div>
-        <h2>{{ c.subtitulo }}</h2>
-        {% for e in c.estrofas %}
-        <p class="estrofa">{% for l in e %}{{ l }}<br>{% endfor %}</p>
-        {% endfor %}
-        <p class="firma">{{ c.firma }}</p>
+        <h2>nunca sabré a qué hora preparar mi corazón...</h2>
+        <p class="estrofa">Eres una persona maravillosa, brillante y alegre,<br>una muy buena persona que merece lo mas bueno de la vida<br>siempre estas para mi igual que jesa y eso lo aprecio bastante<br>ambos son amistades muy importantes para mi.<br></p>
+        <p class="estrofa">gracias por estar para mi <br>y ser alguien importante en mi vida<br>ojala te la hayas pasado muy bien en tu dia<br>espero mi parte de pastel por paloma mensajera je.<br></p>
+        <p class="estrofa">Muchas felicidades saeeee,<br></p>
+        <p class="firma">Con cariño, Wen 💛</p>
       </div>
     </div>
     <div class="solapa-atras"></div>
@@ -35,14 +35,14 @@
     <div class="solapa" id="solapa"></div>
     <div class="sello" aria-hidden="true">💛</div>
     <div class="etiqueta">
-      <p>De: <b>{{ c.de }}</b></p>
-      <p>Para: <b>{{ c.para }}</b></p>
+      <p>De: <b>Wen</b></p>
+      <p>Para: <b>Sad</b></p>
     </div>
   </div>
 
   <button class="boton" id="btn" type="button">Click para abrir</button>
 </main>
 
-<script src="{{ url_for('static', filename='app.js') }}"></script>
+<script src="static/app.js"></script>
 </body>
 </html>
