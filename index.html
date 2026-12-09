@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para {{ c.para }} 💛</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="encaje" aria-hidden="true"></div>
+
+<main class="escena">
+  <div class="sobre" id="sobre">
+    <div class="carta" id="carta">
+      <div class="papel">
+        <h1 class="titulo">{{ c.titulo }}<span>{{ c.para }}</span></h1>
+        <figure class="foto">
+          <img src="{{ url_for('static', filename='ilustracion.jpg') }}" alt="Ilustración de un niño rubio con una rosa roja" loading="lazy">
+        </figure>
+        <p class="pregunta">{{ c.pregunta }}</p>
+        <blockquote>“{{ c.cita }}”</blockquote>
+        <div class="cinta"></div>
+        <h2>{{ c.subtitulo }}</h2>
+        {% for e in c.estrofas %}
+        <p class="estrofa">{% for l in e %}{{ l }}<br>{% endfor %}</p>
+        {% endfor %}
+        <p class="firma">{{ c.firma }}</p>
+      </div>
+    </div>
+    <div class="solapa-atras"></div>
+    <div class="frente"></div>
+    <div class="solapa" id="solapa"></div>
+    <div class="sello" aria-hidden="true">💛</div>
+    <div class="etiqueta">
+      <p>De: <b>{{ c.de }}</b></p>
+      <p>Para: <b>{{ c.para }}</b></p>
+    </div>
+  </div>
+
+  <button class="boton" id="btn" type="button">Click para abrir</button>
+</main>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
